@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "target": "ES2021",
+        "module": "CommonJS",
+        "rootDir": ".",
+        "outDir": "dist",
+        "strict": true,
+        "noImplicitAny": true,
+        "strictNullChecks": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "lib": [
+            "ES2021",
+            "DOM"
+        ]
+    },
+    "include": [
+        "async-typescript.ts" 
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}

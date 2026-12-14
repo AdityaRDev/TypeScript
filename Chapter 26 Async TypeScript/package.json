@@ -1,0 +1,21 @@
+{
+    "name": "chapter-26-async-typescript",
+    "version": "1.0.0",
+    "description": "Learning asynchronous programming with TypeScript",
+    "main": "dist/async-typescript.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/async-typescript.js",
+        "dev": "tsc --watch"
+    },
+    "keywords": [
+        "typescript",
+        "async",
+        "promises",
+        "javascript"
+    ],
+    "license": "ISC",
+    "devDependencies": {
+        "typescript": "^7.0.2"
+    }
+}
