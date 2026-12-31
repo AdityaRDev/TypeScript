@@ -1,0 +1,19 @@
+{
+    "name": "chapter-27-dom-browser-typescript",
+    "version": "1.0.0",
+    "description": "Learning DOM and Browser TypeScript",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    },
+    "keywords": [
+        "typescript",
+        "dom",
+        "browser",
+        "web-development"
+    ],
+    "license": "ISC"
+}
