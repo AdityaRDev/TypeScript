@@ -49,8 +49,8 @@ I am learning TypeScript step by step, creating examples, practicing concepts, a
 
 ### 🌐 Async and Web Development
 
-* [ ] Chapter 26: Async TypeScript and Promises
-* [ ] Chapter 27: DOM and Browser TypeScript
+* [x] Chapter 26: Async TypeScript and Promises
+* [x] Chapter 27: DOM and Browser TypeScript
 * [ ] Chapter 28: TypeScript with APIs and Fetch
 * [ ] Chapter 29: Node.js with TypeScript
 * [ ] Chapter 30: React with TypeScript
