@@ -1,0 +1,20 @@
+{
+  "name": "chapter-28-typescript-with-apis",
+  "version": "1.0.0",
+  "description": "API stands for **Application Programming Interface**.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "api",
+    "fetch",
+    "rest-api",
+    "web-development"
+  ],
+  "license":"ISC",
+  "type": "commonjs"
+}
